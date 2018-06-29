@@ -11,7 +11,7 @@
   * [日常生活(Daily-Life)](https://github.com/xieqiupeng/Daily-Life)
   * [能力层(Conversation)](https://github.com/xieqiupeng/Workout)
   * [专长(Expertise)](https://github.com/xieqiupeng/Expertise)
-    * [练舞(1Dance)](https://github.com/xieqiupeng/Algorithm-Me)
+    * [练舞(Dance)](https://github.com/xieqiupeng/Algorithm-Me)
     * [健身(Workout)](https://github.com/xieqiupeng/Workout)
 * [产品我(Product-Me)](https://github.com/xieqiupeng/Product-Me)
 * [用户画像(Customer-Profile)](https://github.com/xieqiupeng/Customer-Profile)
