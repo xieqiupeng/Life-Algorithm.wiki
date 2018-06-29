@@ -1,7 +1,4 @@
-### 仓库说明
-Welcome to the Life-Algorithm wiki!
-
-#### Private Repositories
+#### 仓库概要
 1. [人生算法(Life-Algorithm)](https://github.com/xieqiupeng/Life-Algorithm)
 1. [技术和专长(Technology-and-Expertise)](https://github.com/xieqiupeng/Technology-and-Expertise)
 
