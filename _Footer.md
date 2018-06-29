@@ -1,1 +1,3 @@
-[人生算法(Life-Algorithm)](https://github.com/xieqiupeng/Life-Algorithm)
+#### 直播
+我在修改这个项目的时候，
+会考虑直播。
