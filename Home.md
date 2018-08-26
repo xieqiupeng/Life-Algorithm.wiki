@@ -1,6 +1,9 @@
-## [人生算法(Life-Algorithm)](https://github.com/xieqiupeng/Life-Algorithm)
+### [人生算法(Life-Algorithm)](https://github.com/xieqiupeng/Life-Algorithm)
 
-1. [方法论(Methodology)](https://github.com/xieqiupeng/Technology-and-Expertise)
+#### 方法论  
+[操作系统(Operating-System)](https://github.com/xieqiupeng/Technology-and-Expertise)
+
+#### 目录
 1. [数据我(Data-Me)](https://github.com/xieqiupeng/Data-Me)
     1. 分工
         1. [得到(iGetGet)](https://github.com/xieqiupeng/iGetGet)
@@ -30,4 +33,4 @@
 1. [隐私(Concealment)](https://github.com/xieqiupeng/Concealment)
 
 #### 更多
-[目录索引](Catalog.md)
+[索引排序](Catalog.md)
