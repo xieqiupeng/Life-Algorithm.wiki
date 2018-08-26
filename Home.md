@@ -12,8 +12,8 @@
         1. [资金流(Money-Flow)](https://github.com/xieqiupeng/Money-Flow)
     1. 能力层
         1. 专长
-            1. [技术和专长(Technology-and-Expertise)](https://github.com/xieqiupeng/Technology-and-Expertise)
-        1. [健身(Workout)](https://github.com/xieqiupeng/Workout)
+            1. [技术(Technology-and-Expertise)](https://github.com/xieqiupeng/Technology-and-Expertise)
+            1. [健身(Workout)](https://github.com/xieqiupeng/Workout)
 1. [产品我(Product-Me)](https://github.com/xieqiupeng/Product-Me)
     1. [感知层(UI)](https://github.com/xieqiupeng/UI)
     1. 角色层
