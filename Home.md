@@ -5,7 +5,11 @@
 
 #### 目录
 1. [数据我(Data-Me)](https://github.com/xieqiupeng/Data-Me)
-    1. 分工
+    1. 采集脚本
+    1. 清洗
+        1. 具身认知
+    1. 数据存储
+    1. 分析与分工
         1. [得到(iGetGet)](https://github.com/xieqiupeng/iGetGet)
 1. [算法我(Algorithm-Me)](https://github.com/xieqiupeng/Algorithm-Me)
     1. [战略层(Strategy)](https://github.com/xieqiupeng/Origin)
